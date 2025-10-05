@@ -9,14 +9,14 @@
 ![Screenshot](/PICTURES/05_LCD.jpg)
 ![Screenshot](/PICTURES/05A_LCD_SCHEME.JPG)
 ![Screenshot](/PICTURES/06_WeAct_scheme.gif)
-![Screenshot](/PICTURES/07_WeAct_daughterboard_#3.GIF)
+![Screenshot](/PICTURES/07_WeAct_daughterboard_3.GIF)
 ![Screenshot](/PICTURES/08_routing.GIF)
 ![Screenshot](/PICTURES/09_PCB.jpg)
 ![Screenshot](/PICTURES/09A_MOUNTED_TOP.jpg)
 ![Screenshot](/PICTURES/09B_MOUNTED_BOTTOM.jpg)
 ![Screenshot](/PICTURES/10_bottom.jpg)
 ![Screenshot](/PICTURES/11_top.jpg)
-![Screenshot](/PICTURES/12 CUBE.JPG)
+![Screenshot](/PICTURES/12_CUBE.JPG)
 
 
 
